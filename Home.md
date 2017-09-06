@@ -62,7 +62,7 @@ public function getNamespace()
 // Set the Vuex Store State name on the client side.
 public function getState()
 ```
-> See [Optimize events by segmenting your states](#).
+> See [Optimize events by segmenting your states](#) (todo).
 
 ```php
 // Set the channel used for this model
