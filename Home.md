@@ -36,13 +36,13 @@ Simply create methods into your `Store` corresponding to your desired configurat
 // Configure the way your model is converted to an array into the events.
 public function toArray(Model $model)
 ```
-> See [Converting your models, good practices](#).
+> See [Converting your models, good practices](#) (todo).
 
 ```php
 // Set the relation to cascade changes
 public function getCascadeRelations()
 ```
-> See [Refresh relations by Cascade broadcasts](#).
+> See [Refresh relations by Cascade broadcasts](#) (todo).
 
 ```php
 // Set when no events should be sent (same behaviour of the laravel
