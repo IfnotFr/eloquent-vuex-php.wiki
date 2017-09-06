@@ -55,13 +55,13 @@ public function getState()
 > See [Optimize events by segmenting your states](#).
 
 ```php
-// Set the channel used for this model (same behaviour of the laravel
-// broadcastOn method)
+// Set the channel used for this model
 public function broadcastOn()
 ```
+> The behaviour is the same of the laravel broadcastOn event method. You can also use PrivateChannel, See : [Laravel : Authorizing Channels](https://laravel.com/docs/5.5/broadcasting#authorizing-channels).
 
 ```php
 // Set when no events should be sent (same behaviour of the laravel
-// broadcastWhen method)
-public function broadcastOn()
+// broadcastWhen event method)
+public function broadcastWhen()
 ```
