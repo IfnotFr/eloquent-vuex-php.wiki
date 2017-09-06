@@ -1,8 +1,6 @@
-We assume that one Eloquent Model is a Vuex Store, it is configured by adding the `Ifnot\LaravelVuex\Model\IsStore` trait into your Model. Jointly with the `Ifnot\LaravelVuex\ModelObserver`, all your events are broadcasted out of the box.
+You followed [the quick start guide](https://github.com/Ifnot/laravel-vuex-php) and all your events are broadcasted out of the box, that's great ! But now, you may want to configure the behaviour of this Broadcasting, create a new `CarStore`.
 
 ## Linking a Store object
-
-Now you may want to configure the behaviour of this Broadcasting, create a new `CarStore`.
 
 ```php
 use Ifnot\LaravelVuex\Model\Store;
