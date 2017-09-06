@@ -43,7 +43,8 @@ public function toArray(Model $model)
 > See [Converting your models, good practices](#).
 
 ```php
-// Set the Vuex Store namespace name on the client side (or the modules namespace name).
+// Set the Vuex Store namespace name on the client side(or the modules 
+// namespace name).
 public function getNamespace()
 ```
 
@@ -54,6 +55,13 @@ public function getState()
 > See [Optimize events by segmenting your states](#).
 
 ```php
-// 
+// Set the channel used for this model (same behaviour of the laravel
+// broadcastOn method)
+public function broadcastOn()
+```
+
+```php
+// Set when no events should be sent (same behaviour of the laravel
+// broadcastWhen method)
 public function broadcastOn()
 ```
