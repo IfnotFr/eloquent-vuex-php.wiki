@@ -30,6 +30,14 @@ class Car extends Model
 
 Simply create methods into your `Store` corresponding to your desired configuration. You can also take a look at [the default implementation of the `Store`](https://github.com/Ifnot/laravel-vuex-php/blob/master/src/Model/Store.php).
 
+### Data and relations
+
+```php
+// Configure the way your model is converted to an array into the events.
+public function toArray(Model $model)
+```
+> See [Converting your models, good practices](#).
+
 ```php
 // Set the relation to cascade changes
 public function getCascadeRelations()
@@ -37,10 +45,12 @@ public function getCascadeRelations()
 > See [Refresh relations by Cascade broadcasts](#).
 
 ```php
-// Configure the way your model is converted to an array into the events.
-public function toArray(Model $model)
+// Set when no events should be sent (same behaviour of the laravel
+// broadcastWhen event method)
+public function broadcastWhen()
 ```
-> See [Converting your models, good practices](#).
+
+### Client and communication
 
 ```php
 // Set the Vuex Store namespace name on the client side(or the modules 
@@ -59,9 +69,3 @@ public function getState()
 public function broadcastOn()
 ```
 > The behaviour is the same of the laravel broadcastOn event method. You can also use PrivateChannel, See : [Laravel : Authorizing Channels](https://laravel.com/docs/5.5/broadcasting#authorizing-channels).
-
-```php
-// Set when no events should be sent (same behaviour of the laravel
-// broadcastWhen event method)
-public function broadcastWhen()
-```
